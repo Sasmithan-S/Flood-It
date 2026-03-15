@@ -1,0 +1,7 @@
+# Fichiers compilés
+*.o
+Flood-it
+
+# Archives
+*.zip
+*.tar.gz
